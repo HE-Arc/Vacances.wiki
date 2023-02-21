@@ -4,7 +4,7 @@
 
 # Maquettes
 
-[Vacances_Gantt.pdf](https://github.com/HE-Arc/Vacances/files/10794536/Vacances_Gantt.pdf)
+[Vacances_Gantt.pdf](https://github.com/HE-Arc/Vacances/files/10794578/Vacances_Gantt.pdf)
 
 # Schéma d'interaction
 
