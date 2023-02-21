@@ -8,7 +8,8 @@
 
 # Diagramme de la base de donnée
 
-![Schema DB](https://user-images.githubusercontent.com/80265286/220358790-aa811144-6931-40d6-8088-78c4959073d1.png)
+![Schema DB](https://user-images.githubusercontent.com/83407013/220366173-98e5a2c0-84e8-4edb-8209-1fdf9ffe6964.png)
+
 
 
 
@@ -18,18 +19,18 @@
 ```
 Table Pokemon {
   id int
-  name string
   stats_id int
+  name string
   obtainable bool
 }
 
 Table OwnedPokemon{
   id int
   pokemon_id int
-  current_happiness int
+  user_id int
   current_area_id int
   request_area_id int
-  user_id int
+  current_happiness int
 }
 
 Table User {
