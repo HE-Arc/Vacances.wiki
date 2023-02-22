@@ -29,7 +29,7 @@ Le site est accompagné d'une partie `Administrateur`. C'est dans cette section 
   - La pension du joueur possède des zones fixes
   - Le joueur peut placer des Pokémon dans les zones (capacité maximale)
   - Zone neutre (les Pokémon sont "inertes" (pas de demandes, n'entraine pas de gain de bonheur/argent))
-  - Magasin de type "[Gacha](https://en.wikipedia.org/wiki/Gacha_game)" (pour acheter de nouveaux Pokémon aléatoires)
+  - Magasin pour acheter de nouveaux Pokémon
 - Système des Pokémon dans la pension
   - Niveau de bonheur
   - Quand le bonheur est rempli, le joueur gagne de l'argent. Le bonheur du Pokémon redescend à 0
@@ -42,7 +42,7 @@ Le site est accompagné d'une partie `Administrateur`. C'est dans cette section 
     - Est-ce un admin ?
   - Pokémons
     - CRUD possible que par un admin
-    - Catégorie (cout d'achat, niveau de bonheur max, etc)
+    - Catégorie (cout d'achat, niveau de bonheur max, etc.)
     - Niveau de bonheur actuel (Pokémon d'un joueur)
     - Nom
     - Image
@@ -54,7 +54,7 @@ Le site est accompagné d'une partie `Administrateur`. C'est dans cette section 
 
 # Objectifs secondaires
 
-- Système de "`glisser-déposer`" pour placer les pokémons dans les zones de la pension.
+- Système de "`glisser-déposer`" pour placer les Pokémon dans les zones de la pension.
 - `Leaderboard` entre les joueurs (qui à le plus d'argent, complété le pokédex, etc.)
 
 
