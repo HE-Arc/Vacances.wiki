@@ -16,7 +16,7 @@ Le projet choisi consiste à créer un jeu sur navigateur.
 
 Le joueur est le gérant d'une pension Pokémon. Son rôle est de veiller que ses pensionnaires soient satisfaits et ainsi obtenir de l'argent pour accueillir de nouveaux Pokémon. Pour veiller à ce bonheur, le joueur devra répondre aux demandes des Pokémon qui souhaiteront être placés dans différents endroits à tout moment.
 
-Le but en tant que joueur est de remplir le pokédex disponible.
+Le but en tant que joueur est de remplir le pokédex disponible en rendant ses Pokémon heureux et ainsi en gagnant de l'argent pour acheter de nouveaux Pokémon.
 
 Le site est accompagné d'une partie `Administrateur`. C'est dans cette section que de nouveaux Pokémon pourront être ajoutés au jeu.
 
