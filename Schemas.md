@@ -4,7 +4,7 @@
 
 # Gantt
 
-[Vacances_Gantt.pdf](https://github.com/HE-Arc/Vacances/files/10794578/Vacances_Gantt.pdf)
+![image](https://user-images.githubusercontent.com/81592096/220569424-f4f0dbd2-c358-4baf-8056-d2af0ec80c7a.png)
 
 # Schéma d'interaction
 
