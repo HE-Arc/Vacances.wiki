@@ -35,11 +35,13 @@ Superviseurs :
 
 | Nom | Version (local) | Version (VM) |
 |---|-----|---|
-| PHP | §§§ | §§§ |
-| MySql | §§§ | §§§ |
-| Apache | §§§ | - |
-| NGINX | - | §§§ |
-| PHPMyAdmin | §§§ | - |
+| NGINX | - | 1.18.0 |
+|Image Docker| - | Ubuntu 22.04.1 LTS |
+|Gunicorn|-|20.1.0|
+|Python|3.11.1|3.10.6|
+|pip|22.3.1|22.0.2|
+|Node.js|18.13.0|18.13.0|
+|NPM|8.19.3|8.15|
 
 ## Logiciels pour la documentation
 | Nom | Version | Utilité |
