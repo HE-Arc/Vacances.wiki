@@ -29,8 +29,6 @@ Superviseurs :
 
 # Logiciels et versions
 
-§§§ TODO Les versions / éléments §§§
-
 ## Serveur
 
 | Nom | Version (local) | Version (VM) |
@@ -51,8 +49,6 @@ Superviseurs :
 | Excel | Office 365 | Pour le schéma d'interaction |
 
 ## Logiciels pour le développement
-
-§§§ TODO §§§ Les versions / éléments
 
 | Nom | Version | Utilité |
 |---|-----|---|
