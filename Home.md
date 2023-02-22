@@ -13,8 +13,17 @@ Superviseurs :
 
 # Liens importants
 - Description du projet : https://github.com/HE-Arc/slides-devweb/wiki/Projets-2022-2023
-- Site de production : https://vacances.k8s.ing.he-arc.ch/
-> Le site est automatiquement déployé en production lors de push sur le dépôt git du projet
+<html>
+<body>
+<!--StartFragment-->
+
+team | ssh port | ssh user | url | api_url
+-- | -- | -- | -- | --
+vacances | 30343 | django | https://vacances.k8s.ing.he-arc.ch | https://api-vacances.k8s.ing.he-arc.ch
+
+<!--EndFragment-->
+</body>
+</html>
 
 # Contenu du wiki
 
@@ -77,4 +86,22 @@ Aucune spécifique en dehors des dépendances automatiques lors de la création 
   - `php artisan db:seed` (envoie des données tests sur la BDD)
 
 # Sources
-- Déploiement du site sur le Docker : [Projet Vapeur](https://github.com/HE-Arc/Vapeur/wiki/Manuel-du-developpeur)
+- Déploiement du site sur le Docker : [Projet Vapeur](https://github.com/HE-Arc/Vapeur/wiki/Manuel-du-developpeur)team
+
+ssh port
+
+ssh user
+
+url
+
+api_url
+
+vacances
+
+30343
+
+django
+
+https://vacances.k8s.ing.he-arc.ch/
+
+https://api-vacances.k8s.ing.he-arc.ch/
