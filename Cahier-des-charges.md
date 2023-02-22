@@ -29,7 +29,7 @@ Le site est accompagné d'une partie `Administrateur`. C'est dans cette section 
   - La pension du joueur possède des zones fixes
   - Le joueur peut placer des Pokémon dans les zones (capacité maximale)
   - Zone neutre (les Pokémon sont "inertes" (pas de demandes, n'entraine pas de gain de bonheur/argent))
-  - Magasin de type "gatcha" (pour acheter de nouveaux Pokémon aléatoires)
+  - Magasin de type "Gacha" (pour acheter de nouveaux Pokémon aléatoires)
 - Système des Pokémon dans la pension
   - Niveau de bonheur
   - Quand le bonheur est rempli, le joueur gagne de l'argent. Le bonheur du Pokémon redescend à 0
