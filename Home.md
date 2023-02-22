@@ -56,10 +56,10 @@ Superviseurs :
 
 | Nom | Version | Utilité |
 |---|-----|---|
-| VS Code | §§§ | IDE pour le développement
+| VS Code | 1.75.1 | IDE pour le développement
 | Git | 2.38.0 | Pour le gestionnaire de version, couplé avec GitLab |
-| Django Framework | §§§<br>(`python §§§`) | Framework utilisé pour le projet (BackEnd)
-| VueJS | §§§ | Framework utilisé pour le projet (FrontEnd)
+| Django Framework | 4.1.5 | Framework utilisé pour le projet (BackEnd)
+| VueJS | 3.2.45 | Framework utilisé pour le projet (FrontEnd)
 
 
 ### Bibliothèques ajoutées
