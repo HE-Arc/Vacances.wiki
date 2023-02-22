@@ -86,4 +86,4 @@ Aucune spécifique en dehors des dépendances automatiques lors de la création 
   - `php artisan db:seed` (envoie des données tests sur la BDD)
 
 # Sources
-- Déploiement du site sur le Docker : [Projet Vapeur](https://github.com/HE-Arc/Vapeur/wiki/Manuel-du-developpeur)team
+- Déploiement du site sur le Docker : [Projet Vapeur](https://github.com/HE-Arc/Vapeur/wiki/Manuel-du-developpeur)
