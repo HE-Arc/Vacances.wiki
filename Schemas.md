@@ -6,7 +6,7 @@ Le joueur non-admin peut également visualiser le Pokédex mais ne peut pas fair
 
 # Gantt
 
-![image](https://user-images.githubusercontent.com/81592096/220569424-f4f0dbd2-c358-4baf-8056-d2af0ec80c7a.png)
+![image](https://user-images.githubusercontent.com/81592096/220620762-1613db8e-672a-43cf-8a31-a2d9cb2d399e.png)
 
 # Schéma d'interaction
 
