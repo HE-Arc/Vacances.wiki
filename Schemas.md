@@ -1,6 +1,6 @@
 # Maquettes
 
-![Vacances_Maquettes](https://user-images.githubusercontent.com/81592096/220626042-cc3c1b20-dc60-4b85-9128-61cc5935eb81.png)
+![Vacances_Maquettes](https://user-images.githubusercontent.com/81592096/220626345-e0f064be-aa07-4db5-abd1-c1c24bce0bbb.png)
 
 Le joueur non-admin peut également visualiser le Pokédex mais ne peut pas faire de modification, de suppression ou de création.
 
