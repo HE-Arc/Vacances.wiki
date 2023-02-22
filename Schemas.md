@@ -10,7 +10,7 @@ Le joueur non-admin peut également visualiser le Pokédex mais ne peut pas fair
 
 # Schéma d'interaction
 
-![schema-interaction]() **[A VENIR]**
+![image](https://user-images.githubusercontent.com/81592096/220685007-23a2e1b6-b6fe-45a7-bbb7-273ec184006d.png)
 
 # Diagramme de la base de donnée
 
