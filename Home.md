@@ -19,7 +19,6 @@ Superviseurs :
 # Contenu du wiki
 
 - [Cahier des charges](./Cahier-des-charges)
-- [Maquettes](./Maquettes)
 - [Schémas](./Schemas)
 
 # Présentation
