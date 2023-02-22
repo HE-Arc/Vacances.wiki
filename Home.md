@@ -87,21 +87,3 @@ Aucune spécifique en dehors des dépendances automatiques lors de la création 
 
 # Sources
 - Déploiement du site sur le Docker : [Projet Vapeur](https://github.com/HE-Arc/Vapeur/wiki/Manuel-du-developpeur)team
-
-ssh port
-
-ssh user
-
-url
-
-api_url
-
-vacances
-
-30343
-
-django
-
-https://vacances.k8s.ing.he-arc.ch/
-
-https://api-vacances.k8s.ing.he-arc.ch/
