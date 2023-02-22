@@ -14,34 +14,40 @@ Le joueur non-admin peut également visualiser le Pokédex mais ne peut pas fair
 
 # Diagramme de la base de donnée
 
-![Vacances_SchemaBaseDeDonnees](https://user-images.githubusercontent.com/81592096/220366537-08171b43-57b8-4277-90d3-045dd7e3ff2a.png)
+![Vacances_SchemaBaseDeDonnees](https://user-images.githubusercontent.com/83407013/220679789-8097a8aa-447f-466b-8354-ae73107996f3.png)
+
 
 <details> 
   <summary>Code pour le générer sous dbdiagram.io</summary>
   
 ```
-Table Pokemon {
-  id int
-  stats_id int
-  name string
-  obtainable bool
-}
-
-Table OwnedPokemon{
-  id int
-  pokemon_id int
-  user_id int
-  current_area_id int
-  request_area_id int
-  current_happiness int
-}
-
 Table User {
   id int
   name string
-  is_admin bool
   password string
-  current_cash int
+}
+
+Table Player {
+  id int
+  user int
+  username varchar
+  is_admin bool
+  money int
+}
+
+Table PokemonType {
+  id int
+  name string
+  max_hapiness int
+  cost int
+  cash_factor double  
+}
+
+Table Pokemon {
+  id int
+  pokemon_type int
+  name string
+  obtainable bool
 }
 
 Table Area {
@@ -50,18 +56,21 @@ Table Area {
   size int
 }
 
-Table Stats {
+Table OwnedPokemon {
   id int
-  name string
-  max_hapiness int
-  cost int
-  cash_factor double  
+  pokemon int
+  player int
+  current_area int
+  request_area int
+  current_happiness int
 }
 
-Ref: User.id < OwnedPokemon.user_id
-Ref: Pokemon.stats_id > Stats.id
-Ref: Pokemon.id > OwnedPokemon.pokemon_id
-Ref: OwnedPokemon.current_area_id > Area.id
-Ref: OwnedPokemon.request_area_id > Area.id
+
+Ref: User.id - Player.user
+Ref: Player.id < OwnedPokemon.player
+Ref: Pokemon.pokemon_type > PokemonType.id
+Ref: Pokemon.id > OwnedPokemon.pokemon
+Ref: OwnedPokemon.current_area > Area.id
+Ref: OwnedPokemon.request_area > Area.id
 ```
 </details>
