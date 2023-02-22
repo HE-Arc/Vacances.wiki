@@ -2,7 +2,7 @@
 
 ![Vacances_Maquettes](https://user-images.githubusercontent.com/81592096/220364633-585cbd65-5ea0-45bc-b29b-90f446a2f58b.png)
 
-Le joueur non-admin peut également visualiser le Pokédex mais pas faire de modification, de suppression ou de création.
+Le joueur non-admin peut également visualiser le Pokédex mais ne peut pas faire de modification, de suppression ou de création.
 
 # Gantt
 
