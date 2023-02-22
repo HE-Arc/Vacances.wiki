@@ -17,9 +17,9 @@ Superviseurs :
 <body>
 <!--StartFragment-->
 
-team | ssh port | ssh user | url | api_url
--- | -- | -- | -- | --
-vacances | 30343 | django | https://vacances.k8s.ing.he-arc.ch | https://api-vacances.k8s.ing.he-arc.ch
+team | ssh port | ssh user | url | api_url | docker container |
+-- | -- | -- | -- | -- | -- |
+vacances | 30343 | django | https://vacances.k8s.ing.he-arc.ch | https://api-vacances.k8s.ing.he-arc.ch | 157.26.64.211 |
 
 <!--EndFragment-->
 </body>
