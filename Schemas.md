@@ -14,7 +14,7 @@ Le joueur non-admin peut également visualiser le Pokédex mais ne peut pas fair
 
 # Diagramme de la base de donnée
 
-![Vacances_SchemaBaseDeDonnees](https://user-images.githubusercontent.com/83407013/220679789-8097a8aa-447f-466b-8354-ae73107996f3.png)
+![Vacances_SchemaBaseDeDonnees](https://user-images.githubusercontent.com/83407013/221421467-8d2383a0-3703-41e0-8ce7-811394134f58.png)
 
 
 <details> 
