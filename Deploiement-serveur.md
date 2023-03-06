@@ -101,7 +101,7 @@ server {
 }
 ```
 
-======================== NEW (nginx.conf.new) (pour l'instant On utilise "OLD", y a des problème de CSS avec la version "new") ============================================
+======================== NEW (nginx.conf.new) (version actuelle) ============================================
 
 ```nginx
 server {
@@ -127,13 +127,26 @@ server {
         proxy_set_header Host $host;
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
     }
-    location /api/static/ {
+    location /static/ {
         alias /home/django/project/Vacances/api/static/;
         # De base c'était : alias /home/django/.project-default/backend/static/;
     }
 }
 ```
 
+copier le .env du front:
+```bash
+cd /home/django/project/Vacances/frontend
+
+cp .env.example .env
+
+nano .env
+```
+
+```ini
+VITE_DATABASE_SERVER_NAME = "https://vacances.k8s.ing.he-arc.ch"
+# Compatible qu'avec la 2eme version de nginx.conf
+```
 
 sudo service nginx restart
 
