@@ -76,16 +76,23 @@ Aucune spécifique en dehors des dépendances automatiques lors de la création 
 
 ## Getting started
 
-§§§ TODO c'est encore les données Laravel §§§
+- Après avoir cloné le projet : 
+  - Dans le dossier frontend, copier le fichier .env.example et le renommer .env
+  - Faire de même avec le fichier .env.example dans le dossier api
+  - Ouvrir un terminal
+  - `cd frontend` (se déplacer dans le projet Vue.js)
+  - `npm install` (installe toutes les dépendances nécessaires)
+  - `npm run dev` (lance le serveur sur le port 5371)
 
-- Après avoir clone le projet : 
-  - `composer install` (installation des dépendances)
-  - Faire une copie du fichier `.env.exemple` vers `.env` (à la racine du projet), puis changer : 
-    - `DB_DATABASE=GiraffePalladium` (ou tout autre nom de BDD)
-    - `DB_USERNAME=root`
-  - `php artisan key:generate` (génération de la clé d'application)
-  - `php artisan migrate` (créé la structure de la BDD)
-  - `php artisan db:seed` (envoie des données tests sur la BDD)
+  - Ouvrir un autre terminal
+  - `cd api` (se déplacer dans le projet Django)
+  - `pip install -r requirements.txt` (installe les packages nécessaires)
+  - `python manage.py createsuperuser --email admin@example.com --username admin` (créer un nouveau superuser)
+  - choisir un mot de passe
+  - Si la commande ne marche pas, ajoutez `winpty ` devant la commande
+  - `python manage.py migrate` (appliquer les migrations de la base de données)
+  - `python manage.py loaddata pokemon_data.json` (charge des données dans la base de données)
+  - `python manage.py runserver` (lance le serveur sur le port 8000)
 
 # Sources
 - Déploiement du site sur le Docker : https://github.com/HE-Arc/slides-devweb/wiki/D%C3%A9ploiement-:-Django
