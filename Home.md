@@ -21,7 +21,7 @@ Superviseurs :
 
 team | ssh port | ssh user | url | api_url | docker container |
 -- | -- | -- | -- | -- | -- |
-vacances | 30343 | django | https://vacances.k8s.ing.he-arc.ch | https://api-vacances.k8s.ing.he-arc.ch | 157.26.64.211 |
+vacances | 30343 | django | https://vacances.k8s.ing.he-arc.ch | https://vacances.k8s.ing.he-arc.ch/api/ | 157.26.64.211 |
 
 <!--EndFragment-->
 </body>
@@ -88,4 +88,4 @@ Aucune spécifique en dehors des dépendances automatiques lors de la création 
   - `php artisan db:seed` (envoie des données tests sur la BDD)
 
 # Sources
-- Déploiement du site sur le Docker : [Projet Vapeur](https://github.com/HE-Arc/Vapeur/wiki/Manuel-du-developpeur)
+- Déploiement du site sur le Docker : https://github.com/HE-Arc/slides-devweb/wiki/D%C3%A9ploiement-:-Django
