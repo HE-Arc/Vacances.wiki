@@ -1,5 +1,7 @@
 **Vacances ?**
 
+Vacances ? Oui, mais pas pour vous !
+
 # Comité de pilotage
 
 Membres du groupe :
