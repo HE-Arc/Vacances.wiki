@@ -1,3 +1,5 @@
+[[__TOC__]]
+
 > Les commandes sont à faire dans un terminal
 
 # Connexion SSH
@@ -25,8 +27,8 @@ sudo kill [PID]
 
 Ces actions vont faire crash le serveur, et le redémarrer automatiquement (peut nécessiter un peu de temps).
 
-> Après le redémarrage, il faut supprimer les entrées SSH enregistrée sur la machine physique, et les ajouter à nouveau.
-> Sous windows : `C:\Users\[USER]\.ssh\known_hosts`
+> Après le redémarrage, il faut supprimer les entrées SSH enregistrées sur la machine physique, et les ajouter à nouveau.
+> Sous Windows : `C:\Users\[USER]\.ssh\known_hosts`
 
 # Configuration du serveur
 
