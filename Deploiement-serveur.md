@@ -1,30 +1,75 @@
-****** CMD ******
+> Les commandes sont à faire dans un terminal
+
+# Connexion SSH
+
 ```bash
 ssh django@157.26.64.211 -p30343
+```
 
+# Procédure de redémarrage du docker (serveur)
+
+S'il faut faire redémarrer le docker du serveur, il faut faire les étapes suivantes :
+
+```bash
+# Rechercher le processus tail
+top | grep tail
+# ou simplement "top"
+
+# Récupérer le PID du processus tail
+# Exemple :  1234 tail
+
+# Tuer le processus tail
+sudo kill [PID]
+# Exemple : sudo kill 1234
+```
+
+Ces actions vont faire crash le serveur, et le redémarrer automatiquement (peut nécessiter un peu de temps).
+
+> Après le redémarrage, il faut supprimer les entrées SSH enregistrée sur la machine physique, et les ajouter à nouveau.
+> Sous windows : `C:\Users\[USER]\.ssh\known_hosts`
+
+# Configuration du serveur
+
+```bash
 cd /home/django/project/
+
 mkdir ssh
 ssh-keygen
 # Sauver dans :
-/home/django/project/ssh/id_rsa
+#               /home/django/project/ssh/id_rsa
 
 nano custom-start.sh
-# ============ Ajouter :
-# cp /home/django/project/ssh/id_rsa /home/django/.ssh/id_rsa
-# cp /home/django/project/ssh/id_rsa.pub /home/django/.ssh/id_rsa.pub
-#
-# sudo systemctl restart gunicorn
+```
+Ajouter dans le fichier :
+```ini
 
-cd ./ssh
-cp ./ /home/django/.ssh -r
+cp /home/django/project/ssh/id_rsa /home/django/.ssh/id_rsa
+cp /home/django/project/ssh/id_rsa.pub /home/django/.ssh/id_rsa.pub
 
-cat ./id_rsa.pub
+sudo systemctl restart gunicorn
 ```
 
------>>> Copier la sortie
+> Chaque fois que le serveur est redémarré, ses données SSH sont effacées. Là on les remets à chaque démarrage.
+> On démarre également le serveur Gunicorn (serveur python)
 
 
-****** GITHUB ******
+> Soit on redémarre le serveur pour avoir les changements, soit on le fait manuellement :
+
+```bash
+cd /home/django/project/ssh
+cp ./ /home/django/.ssh -r
+``` 
+
+# Configuration GitHub
+Toujours dans le terminal du serveur :
+```bash
+cd /home/django/project/ssh
+
+cat ./id_rsa.pub
+# On copie la sortie, qu'on va coller dans Github
+```
+
+Sur **Github** :
 
 https://github.com/HE-Arc/Vacances/settings/keys/new
 
@@ -33,17 +78,21 @@ Ajouter les données :
 - Key : [COLLER Le RSA Obtenu précédement]
 - Allow Write Access ----> Desactivé
 
-
-****** CMD ******
+# Clonage du projet
+Dans le terminal du serveur :
 ```bash
-
 cd /home/django/project/
 
 git clone git@github.com:HE-Arc/Vacances.git
 
 # S'il y a une demande d'ajout de la clé de Github :
-yes
+#            yes
+```
 
+# Configuration du dépôt cloné
+
+## Dépendances
+```bash
 cd /home/django/project/Vacances
 
 # NodeJS
@@ -60,15 +109,60 @@ nano custom-start.sh
 # ============ Ajouter (avant le "sudo systemctl restart gunicorn") :
 # pip install -r /home/django/project/Vacances/api/requirements.txt 
 ```
+> Comme les dépendances python sont installées en dehors du dossier sauvegardé, il est nécessaire de les installer à chaque redémarrage du serveur. C'est pour ça qu'on les ajoute dans le fichier custom-start.sh
 
-Redémarrer le serveur (en le faisant crash (`top`, chercher le PID de `tail`, `sudo kill [PID]`))
+> Soit on redémarre le serveur pour installer les dépendances python, soit on le fait manuellement :
+
+```bash
+pip install -r /home/django/project/Vacances/api/requirements.txt
+
+# Comme il y a eu des modification coté python, il faut redémarrer gunicorn
+sudo systemctl restart gunicorn
+```
+
+## Partie front
+copier le .env du front:
+```bash
+cd /home/django/project/Vacances/frontend
+
+cp .env.example .env
+
+nano .env
+```
+
+```ini
+VITE_DATABASE_SERVER_NAME = "https://vacances.k8s.ing.he-arc.ch"
+# Compatible qu'avec la 2eme version de nginx.conf
+
+# Si on utilise la 1ere version, il faut mettre :
+#    "https://api-vacances.k8s.ing.he-arc.ch"
+```
+
+## Partie back
+```bash
+cd /home/django/project/Vacances/api/vacances
+cp .env.example .env
+
+nano .env
+```
+```ini
+DEBUG=False
+
+ALLOWED_HOSTS=vacances.k8s.ing.he-arc.ch,api-vacances.k8s.ing.he-arc.ch
+# (on met les 2 allowed host pour supporter les 2 versions NGINX mentionné plus tard)
+```
 
 # Serveur NGINX (serveur web)
-`nano /home/django/project/nginx.conf`
-
-============ Ajouter :
-======================== OLD (nginx.conf.old) ============================================
+```bash
+nano /home/django/project/nginx.conf
 ```
+
+Et ajouter ce qui est nécessaire (pour le projet, la version utilisée est celle du chapitre "[**Nouvelle configuration**](#nouvelle-configuration)")
+
+## Ancienne configuration
+> Il s'agit de l'ancienne configuration, elle a été sauvée dans `nginx.conf.old` (non présent de base)
+
+```nginx
 # Django
 server {
     listen 80;
@@ -101,7 +195,10 @@ server {
 }
 ```
 
-======================== NEW (nginx.conf.new) (version actuelle) ============================================
+## Nouvelle configuration 
+**(version actuelle)**
+
+> Il s'agit de l'ancienne configuration, elle a été sauvée dans `nginx.conf.new` (non présent de base)
 
 ```nginx
 server {
@@ -134,22 +231,10 @@ server {
 }
 ```
 
-copier le .env du front:
+Il ne reste plus qu'à redémarrer le serveur NGINX :
 ```bash
-cd /home/django/project/Vacances/frontend
-
-cp .env.example .env
-
-nano .env
-```
-
-```ini
-VITE_DATABASE_SERVER_NAME = "https://vacances.k8s.ing.he-arc.ch"
-# Compatible qu'avec la 2eme version de nginx.conf
-```
-
 sudo service nginx restart
-
+```
 
 ---->>>> Le serveur (partie front) est accessible
 - https://vacances.k8s.ing.he-arc.ch/
@@ -174,28 +259,14 @@ Restart=always
 WantedBy=multi-user.target
 ```
 
-*** Dans le projet ****
-```bash
-cd /home/django/project/Vacances/api/vacances
-cp .env.example .env
-
-nano .env
-
-# Modifier le fichier ".env" :
-# DEBUG=False
-# # ALLOWED_HOSTS=vacances.k8s.ing.he-arc.ch,api-vacances.k8s.ing.he-arc.ch
-
-# (on met les 2 allowed host pour supporter les 2 versions nginx au cas ou)
-```
-
 `sudo systemctl restart gunicorn`
-
-(J'ai redem le serveur pour être sur)
+> Il peut être interessant de redémarrer le serveur Docker, pour s'assurer du bon fonctionnement du `custom-start.sh`
 
 ---->>>> Le serveur (partie back) est accessible
-- https://api-vacances.k8s.ing.he-arc.ch/
+- https://vacances.k8s.ing.he-arc.ch/api/
 
-# Base de données
+# Configuration de la base de données
+> Sur le servuer, on utilise une base de données Postgres
 
 ```bash
 # Obtenir nos identifiants
@@ -209,7 +280,7 @@ cat /root/secret-mount/postgres-password ; echo
 
 exit # Quitter le mode root
 
-# Les mettres dans le fichier ".env"
+# Les mettres dans le fichier ".env" du backend
 nano /home/django/project/Vacances/api/vacances/.env
 ```
 
@@ -225,7 +296,7 @@ DB_PORT=5432
 DB_PASSWORD=[COPIER LE MOT DE PASSE]
 ```
 
-# ACTIONS A FAIRE MANUELLEMENT SUR LE SERVEUR
+## Création et population
 ```bash
 # Créer la base de données
 cd /home/django/project/Vacances/api
@@ -247,7 +318,8 @@ Redémarer gunicorn :
 sudo systemctl restart gunicorn
 ```
 
-# Ajouter le CSS de la page admin
+# Ajouter le CSS de l'API Django
+> pour les pages "`api` et `admin`"
 
 ```bash
 cd /home/django/project/Vacances/api/
@@ -266,10 +338,11 @@ sudo kill [PID]
 
 et s'assurer que les pages sont accessibles :
 - https://vacances.k8s.ing.he-arc.ch/
-- https://api-vacances.k8s.ing.he-arc.ch/
+- https://vacances.k8s.ing.he-arc.ch/api/
+- https://vacances.k8s.ing.he-arc.ch/api/admin
 
 
-# MaJ Manuel du site
+# Mettre à jour le site (MaJ Manuel)
     
 ```bash
 cd /home/django/project/Vacances
@@ -280,8 +353,7 @@ cd /home/django/project/Vacances/api
 python manage.py migrate
 python manage.py loaddata pokemon_data.json # Seed
 
-
-# Est-ce requis ?
+# Redémarrer les services
 sudo systemctl restart gunicorn
 sudo service nginx restart
 
@@ -316,4 +388,28 @@ La correction pour que ça marche sur linux est de retirer le `; sys_platform ==
 ou l'installer manuellement sur le serveur
 ```bash
 pip install tzdata
+```
+
+## Gunicorn qui ne redémarre pas
+
+Lors de l'execution de la commande `sudo systemctl restart gunicorn`, le service peut redémarer, mais n'arrêter durant le redémarrage. Il faut alors le tuer manuellement et le redémarrer.
+
+```bash
+sudo systemctl restart gunicorn
+# (attendre un peu, pour s'assurer du bon redémarrage du service)
+
+
+# Vérifier que le service est bien en cours d'exécution
+sudo systemctl status gunicorn
+# Si le service est en cours d'execution, c'est bon
+# Si le service n'est pas actif, suivre les instructions ci-dessous
+
+# Obtention du PID de gunicorn
+top | grep gunicorn
+# Plusieurs peuvent apparaitre, il faut tous les tuer (le 1er ferme les autres)
+
+sudo kill [PID]
+
+# Redémarrer le service
+sudo systemctl start gunicorn
 ```
