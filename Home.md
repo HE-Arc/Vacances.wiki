@@ -98,6 +98,15 @@ Après avoir cloné le projet :
     - `python manage.py loaddata pokemon_data.json` (charge des données dans la base de données)
     - `python manage.py runserver` (lance le serveur sur le port 8000)
 
+# Comptes existants
+> Uniquement à titre d'informations pour l'évaluation du projet, en temps normal ces comptes ne devrait pas être partagés et plus sécurisés.
+
+Compte administrateur<br> du serveur de production | https://vacances.k8s.ing.he-arc.ch/api/admin/
+--|--
+Compte | admin
+Mot de passe | admin
+
+
 # Sources
 - Déploiement du site sur le Docker : https://github.com/HE-Arc/slides-devweb/wiki/D%C3%A9ploiement-:-Django
 - [Images, polices, tuto, etc](../Sources)
