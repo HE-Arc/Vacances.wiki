@@ -1,5 +1,7 @@
 > Les commandes sont à faire dans un terminal
 
+> [**Chapitre de mise à jour manuelle du site sur le serveur**](#mettre-%C3%A0-jour-le-site-maj-manuelle)
+
 # Connexion SSH
 
 ```bash
@@ -331,8 +333,8 @@ python manage.py collectstatic
 Pour s'assurer que tout marche correctement, redémarrer le serveur.
 
 ```bash
-top
-[Chercher le PID de "tail"]
+top | grep tail
+# ou avec "top" et Chercher le PID de "tail"
 sudo kill [PID]
 ```
 
@@ -342,7 +344,7 @@ et s'assurer que les pages sont accessibles :
 - https://vacances.k8s.ing.he-arc.ch/api/admin
 
 
-# Mettre à jour le site (MaJ Manuel)
+# Mettre à jour le site (MaJ manuelle)
     
 ```bash
 cd /home/django/project/Vacances
