@@ -1,5 +1,3 @@
-[[__TOC__]]
-
 > Les commandes sont à faire dans un terminal
 
 # Connexion SSH
