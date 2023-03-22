@@ -8,6 +8,8 @@ Le joueur non-admin peut également visualiser le Pokédex mais ne peut pas fair
 
 ![image](https://user-images.githubusercontent.com/81592096/220620762-1613db8e-672a-43cf-8a31-a2d9cb2d399e.png)
 
+![image](https://user-images.githubusercontent.com/81592096/226902097-ad1ad20f-029c-4161-8a3f-810ad1c41129.png)
+
 # Schéma d'interaction
 
 ![image](https://user-images.githubusercontent.com/81592096/220685007-23a2e1b6-b6fe-45a7-bbb7-273ec184006d.png)
