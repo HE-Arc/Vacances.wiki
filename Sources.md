@@ -2,7 +2,7 @@
 - [Icones `Google Icons`](https://fonts.google.com/icons)
 - [Gif Pikachu "bouée" + icone du site](http://www.animated-gifs.fr/category_cartoons/pokemon-pikachu/index-fr.php?page=2)
   - [Lien direct du gif](http://www.animated-gifs.fr/category_cartoons/pokemon-pikachu/pikachu-16874452.gif)
-- [Icone Pokéball](https://www.deviantart.com/cottenheart/art/Pokeball-cutie-mark-474369873
+- [Icone Pokéball](https://www.deviantart.com/cottenheart/art/Pokeball-cutie-mark-474369873)
 
 **Polices**
 - ["Texte logo"](https://www.fonttopng.com/en/font-generator/pokemon-font/index.php)
