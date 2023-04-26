@@ -354,6 +354,7 @@ git pull
 cd /home/django/project/Vacances/api
 python manage.py migrate
 python manage.py loaddata pokemon_data.json # Seed
+python manage.py loaddata area_data.json
 
 # Redémarrer les services
 sudo systemctl restart gunicorn
