@@ -343,6 +343,11 @@ et s'assurer que les pages sont accessibles :
 - https://vacances.k8s.ing.he-arc.ch/api/
 - https://vacances.k8s.ing.he-arc.ch/api/admin
 
+## Player "Admin"
+Pour utiliser le compte "admin" créer, il faut lui ajouter un "Player" ayant le même nom que le "user" :
+- `https://vacances.k8s.ing.he-arc.ch/api/admin/vacancesapp/player/add/`
+- ![image](https://user-images.githubusercontent.com/80265286/234577656-f5bb867b-c04d-4150-87f9-bf7a669c3e19.png)
+
 
 # Mettre à jour le site (MaJ manuelle)
     
