@@ -12,11 +12,17 @@ Le joueur non-admin peut également visualiser le Pokédex mais ne peut pas fair
 
 # Schéma d'interaction
 
-![image](https://user-images.githubusercontent.com/81592096/220685007-23a2e1b6-b6fe-45a7-bbb7-273ec184006d.png)
+## Backend
+
+![Backtend](https://user-images.githubusercontent.com/83407013/235656975-2701a9e7-cf51-432b-b984-510538ae10d2.png)
+
+## Frontend
+
+![Frontend](https://user-images.githubusercontent.com/83407013/235657083-36b2e23a-5567-4779-bc79-436f9e44f392.png)
 
 # Diagramme de la base de donnée
 
-![Vacances_SchemaBaseDeDonnees](https://user-images.githubusercontent.com/83407013/221421467-8d2383a0-3703-41e0-8ce7-811394134f58.png)
+![Vacances_SchemaBaseDeDonnees](https://user-images.githubusercontent.com/83407013/235657654-407a9cea-6358-4f59-affa-77699d649d36.png)
 
 
 <details> 
@@ -33,7 +39,7 @@ Table Player {
   id int
   user int
   username varchar
-  is_admin bool
+  is_manager bool
   money int
 }
 
@@ -52,18 +58,11 @@ Table Pokemon {
   obtainable bool
 }
 
-Table Area {
-  id int
-  name string
-  size int
-}
 
 Table OwnedPokemon {
   id int
   pokemon int
   player int
-  current_area int
-  request_area int
   current_happiness int
 }
 
@@ -72,7 +71,5 @@ Ref: User.id - Player.user
 Ref: Player.id < OwnedPokemon.player
 Ref: Pokemon.pokemon_type > PokemonType.id
 Ref: Pokemon.id > OwnedPokemon.pokemon
-Ref: OwnedPokemon.current_area > Area.id
-Ref: OwnedPokemon.request_area > Area.id
 ```
 </details>
