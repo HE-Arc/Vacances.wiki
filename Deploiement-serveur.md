@@ -369,7 +369,7 @@ cd /home/django/project/Vacances/frontend
 npm run build
 ```
 
-> ‼️ Si le backend est mis à jour, il arrive très (pour ne pas dire toujours) que `GUnicorn` échoue lors du redémarrage.
+> ‼️ Si le backend est mis à jour, il arrive très souvent (pour ne pas dire toujours) que `GUnicorn` échoue lors du redémarrage.
 
 Veuillez vérifier le [chapitre `Gunicorn qui ne redémarre pas`](#Gunicorn-qui-ne-redémarre-pas)
 
