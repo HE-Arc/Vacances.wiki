@@ -111,4 +111,4 @@ Mot de passe | admin
 
 # Sources
 - Déploiement du site sur le Docker : https://github.com/HE-Arc/slides-devweb/wiki/D%C3%A9ploiement-:-Django
-- [Images, polices, tuto, etc](../Sources)
+- [Images, polices, tuto, etc](https://github.com/HE-Arc/Vacances/wiki/Sources)
