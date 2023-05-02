@@ -97,6 +97,10 @@ Après avoir cloné le projet :
       - Si la commande ne marche pas, ajoutez `winpty ` devant la commande
     - `python manage.py loaddata pokemon_data.json` (charge des données dans la base de données)
     - `python manage.py runserver` (lance le serveur sur le port 8000)
+    - Lié le compte admin précédemment créer à un joueur (pour l'utiliser dans l'app.)
+      - Accéder à la page d'administration http://127.0.0.1:8000/api/admin/vacancesapp/player/
+      - Ajouter une entrée pour l'utilisateur admin : ⚠️ le "username" du `Player` doit être le même que le nom du `User` ⚠️
+        - ![image](https://user-images.githubusercontent.com/80265286/234577656-f5bb867b-c04d-4150-87f9-bf7a669c3e19.png)
 
 # Comptes existants
 > Uniquement à titre d'informations pour l'évaluation du projet, en temps normal ces comptes ne devrait pas être partagés et plus sécurisés.
