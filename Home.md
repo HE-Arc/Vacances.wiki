@@ -35,9 +35,7 @@ Site de production : https://vacances.k8s.ing.he-arc.ch
 
 # Présentation
 
-[Présentation.pptx]() **[A VENIR]**
-
-[Présentation.mp4]() **[A VENIR]**
+[Présentation.pptx](https://github.com/HE-Arc/Vacances/files/11372987/Vacances_Presentation.pptx)
 
 # Logiciels et versions
 
