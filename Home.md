@@ -32,6 +32,7 @@ Site de production : https://vacances.k8s.ing.he-arc.ch
 
 - [Cahier des charges](./Cahier-des-charges)
 - [Schémas](./Schemas)
+- [Vacances_UserDoc.pdf](https://github.com/HE-Arc/Vacances/files/11373662/Vacances_UserDoc.pdf)
 
 # Présentation
 
