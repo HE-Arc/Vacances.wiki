@@ -104,14 +104,18 @@ Après avoir cloné le projet :
         - ![image](https://user-images.githubusercontent.com/80265286/234577656-f5bb867b-c04d-4150-87f9-bf7a669c3e19.png)
 
 # Comptes existants
-> Uniquement à titre d'informations pour l'évaluation du projet, en temps normal ces comptes ne devrait pas être partagés et plus sécurisés.
+**Sur le serveur de production**
 
-Compte administrateur<br> du serveur de production | https://vacances.k8s.ing.he-arc.ch/api/admin/
+> ‼️ Uniquement à titre d'informations pour l'évaluation du projet, en temps normal ces comptes ne devrait pas être partagés et plus sécurisés.
+
+> ⚠️ Le compte et le mot de passe sont sensible à la casse.
+
+Compte administrateur<br>Gestion de l'API | https://vacances.k8s.ing.he-arc.ch/api/admin/
 --|--
 Compte | admin
 Mot de passe | admin
   
-Compte Manager  | -
+Compte Manager<br>Gestion des pokémons sur le front | https://vacances.k8s.ing.he-arc.ch/pokemons
 --|--
 Compte | Manager
 Mot de passe | Manager
